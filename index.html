@@ -1,0 +1,44 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Negotiating Volume Slider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎵 MOODY VOLUME SYSTEM 🎵</h1>
+
+<div class="container">
+
+    <h2 id="mood">Current Mood: Angry 😠</h2>
+
+    <div class="display">
+        Requested Volume:
+        <span id="displayVolume">50%</span>
+    </div>
+
+    <div class="sliderContainer">
+        <input type="range" min="0" max="100" value="50" id="slider">
+    </div>
+
+    <button id="negotiate">Negotiate Volume</button>
+
+    <div id="loadingBox"></div>
+
+    <div id="quote"></div>
+
+    <button id="panic">PANIC MUTE</button>
+
+    <div class="tiny">
+        Actual volume (hidden by management):
+        <span id="actualVolume">50%</span>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```

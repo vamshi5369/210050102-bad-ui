@@ -1,0 +1,59 @@
+```css
+body{
+    background: linear-gradient(45deg,purple,orange,cyan);
+    text-align:center;
+    font-family:Comic Sans MS;
+    color:white;
+}
+
+.container{
+    width:500px;
+    margin:auto;
+    padding:30px;
+    border:8px dashed yellow;
+    background:rgba(0,0,0,0.4);
+}
+
+.sliderContainer{
+    position:relative;
+    height:80px;
+}
+
+#slider{
+    width:300px;
+    transition:0.2s;
+}
+
+button{
+    margin:20px;
+    padding:15px;
+    font-size:20px;
+    background:hotpink;
+    border:none;
+    cursor:pointer;
+}
+
+#panic{
+    background:red;
+    color:white;
+    font-size:30px;
+}
+
+#loadingBox{
+    margin-top:20px;
+    font-size:25px;
+    color:yellow;
+}
+
+#quote{
+    margin-top:20px;
+    font-size:20px;
+    color:lime;
+}
+
+.tiny{
+    margin-top:40px;
+    font-size:8px;
+    transform:rotate(180deg);
+}
+```
