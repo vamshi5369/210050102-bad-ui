@@ -1,4 +1,3 @@
-```javascript
 const slider = document.getElementById("slider");
 const negotiate = document.getElementById("negotiate");
 const moodText = document.getElementById("mood");
@@ -95,4 +94,3 @@ panic.addEventListener("click",()=>{
     loadingBox.innerHTML =
         "EVERYTHING HAS BEEN SILENCED";
 });
-```
